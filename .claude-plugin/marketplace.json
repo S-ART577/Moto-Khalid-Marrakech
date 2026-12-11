@@ -1,0 +1,16 @@
+{
+  "name": "moto-khalid-tools",
+  "owner": { "name": "s-art577" },
+  "plugins": [
+    {
+      "name": "harvey",
+      "source": "./plugins/harvey",
+      "description": "Harvey sales skill with five agents (scout, writer, handler, sender, analyst)"
+    },
+    {
+      "name": "taste-skill",
+      "source": { "source": "github", "repo": "Leonxlnx/taste-skill" },
+      "description": "Anti-slop frontend design skill (design-taste-frontend)"
+    }
+  ]
+}
