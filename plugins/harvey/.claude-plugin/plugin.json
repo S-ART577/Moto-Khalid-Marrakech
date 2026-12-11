@@ -1,0 +1,6 @@
+{
+  "name": "harvey",
+  "description": "Harvey sales skill with scout, writer, handler, sender and analyst agents (adapted from github.com/ethanplusai/harvey, MIT)",
+  "version": "1.0.0",
+  "license": "MIT"
+}
