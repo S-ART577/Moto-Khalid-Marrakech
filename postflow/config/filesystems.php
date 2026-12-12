@@ -38,10 +38,11 @@ return [
             'report' => false,
         ],
 
+        // PF_PUBLIC_IN_WEBROOT=true (shared hosting without symlinks): uploads go straight to public/storage.
         'public' => [
             'driver' => 'local',
-            'root' => storage_path('app/public'),
-            'url' => rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
+            'root' => env('PF_PUBLIC_IN_WEBROOT', false) ? public_path('storage') : storage_path('app/public'),
+            'url' => env('PF_PUBLIC_IN_WEBROOT', false) ? '/storage' : rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
             'visibility' => 'public',
             'throw' => false,
             'report' => false,

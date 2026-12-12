@@ -114,7 +114,9 @@ The community manager only sees the brands ticked for her in **Settings > Team**
 
 ## 3. Put it online
 
-Any PHP host with MySQL works (shared hosting included).
+**Hostinger or similar shared hosting, no command line:** see `hostinger/README.md` (ready-made ZIP, SQLite, 7 steps).
+
+Otherwise, any PHP host with MySQL works (shared hosting included).
 
 1. Upload the project, point the domain to the `public/` folder.
 2. Run `composer install --no-dev`, `php artisan migrate --force`, `php artisan storage:link`, and upload the `public/build` folder
